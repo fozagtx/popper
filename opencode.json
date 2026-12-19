@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "opencode/subq-savant-1.4-free",
+  "mcp": {
+    "popper-mcp": {
+      "type": "local",
+      "command": [".venv/bin/popper", "mcp", "--stdio", "--corpus", "corpora/dd-real", "--run", "runs/opencode"],
+      "enabled": true,
+      "environment": {}
+    }
+  }
+}

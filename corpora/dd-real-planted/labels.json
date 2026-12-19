@@ -1,0 +1,95 @@
+{
+ "note": "ALL ITEMS ARE PLANTED. Labels fixed before any system run.",
+ "items": [
+  {
+   "id": "GT-3-1",
+   "set": "GT-3",
+   "planted": true,
+   "a_anchor": "P008.APP.C.T11.r4.c5",
+   "b_anchor": "P011.S2.p1",
+   "label": "genuine",
+   "reconciler": null,
+   "conflict_type": "magnitude"
+  },
+  {
+   "id": "GT-3-2",
+   "set": "GT-3",
+   "planted": true,
+   "a_anchor": "P006.APP.C.S6.T13.r7.c4",
+   "b_anchor": "P012.S2.p1",
+   "label": "genuine",
+   "reconciler": null,
+   "conflict_type": "magnitude"
+  },
+  {
+   "id": "GT-3-3",
+   "set": "GT-3",
+   "planted": true,
+   "a_anchor": "P002.APP.B.T4.r1.c2",
+   "b_anchor": "P013.S2.p1",
+   "label": "genuine",
+   "reconciler": null,
+   "conflict_type": "magnitude"
+  },
+  {
+   "id": "GT-2-1",
+   "set": "GT-2",
+   "planted": true,
+   "a_anchor": "P006.APP.C.S6.T15.r5.c7",
+   "b_anchor": "P014.S2.p1",
+   "label": "reconcilable",
+   "reconciler": "P014.APP.A.p1",
+   "conflict_type": "magnitude"
+  },
+  {
+   "id": "GT-2-2",
+   "set": "GT-2",
+   "planted": true,
+   "a_anchor": "P009.S4.2.T3.r4.c5",
+   "b_anchor": "P015.S2.p1",
+   "label": "reconcilable",
+   "reconciler": "P015.APP.A.p1",
+   "conflict_type": "magnitude"
+  },
+  {
+   "id": "GT-2-3",
+   "set": "GT-2",
+   "planted": true,
+   "a_anchor": "P007.S4.3.T2.r3.c3",
+   "b_anchor": "P016.S2.p1",
+   "label": "reconcilable",
+   "reconciler": "P016.APP.A.p1",
+   "conflict_type": "magnitude"
+  },
+  {
+   "id": "GT-4-1",
+   "set": "GT-4",
+   "planted": true,
+   "a_anchor": "P007.S4.3.T1.r11.c3",
+   "b_anchor": "P017.S2.p1",
+   "label": "reconcilable",
+   "reconciler": "P018.APP.C.p1",
+   "conflict_type": "magnitude"
+  },
+  {
+   "id": "GT-4-2",
+   "set": "GT-4",
+   "planted": true,
+   "a_anchor": "P006.S4.2.T1.r7.c5",
+   "b_anchor": "P019.S2.p1",
+   "label": "reconcilable",
+   "reconciler": "P020.APP.C.p1",
+   "conflict_type": "magnitude"
+  },
+  {
+   "id": "GT-4-3",
+   "set": "GT-4",
+   "planted": true,
+   "a_anchor": "P002.S3.1.T1.r5.c4",
+   "b_anchor": "P021.S2.p1",
+   "label": "reconcilable",
+   "reconciler": "P022.APP.C.p1",
+   "conflict_type": "magnitude"
+  }
+ ]
+}

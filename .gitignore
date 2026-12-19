@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+runs/
+bench-out/
+.popper_active.json
+*.log
+.DS_Store
+
+# Paper sources are fetched, not redistributed. Rebuild with `popper corpus build` (see README).
+corpora/*
+!corpora/dd-real-planted/
+corpora/dd-real-planted/*
+!corpora/dd-real-planted/labels.json
+!corpora/dd-real-planted/labels.sha256
