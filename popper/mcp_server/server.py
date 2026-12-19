@@ -33,7 +33,13 @@ def resolve_active(corpus: str | None, run: str | None) -> tuple[str, str]:
                 corpus, run = corpus or d["corpus"], run or d["run"]
                 break
     if not (corpus and run):
-        raise SystemExit("popper mcp: give --corpus/--run, set POPPER_CORPUS/POPPER_RUN, or run `popper run` first (.popper_active.json)")
+        # Standalone use from OpenCode with no active run: fall back to the bundled default corpus.
+        root = Path(__file__).resolve().parents[2]
+        default = root / "corpora" / "dd-real"
+        if (default / "manifest.json").exists():
+            corpus, run = corpus or str(default), run or str(root / "runs" / "opencode")
+    if not (corpus and run):
+        raise SystemExit("popper mcp: give --corpus/--run, set POPPER_CORPUS/POPPER_RUN, run `popper run` first (.popper_active.json), or build corpora/dd-real")
     return corpus, run
 
 

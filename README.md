@@ -10,6 +10,11 @@ popper is an MCP server that finds contradictions across scientific papers. It r
 
 Every quote, table cell and number the model cites is checked against the source text before a finding is accepted. Counting, statistics and the final labels are computed in code, and every step is written to a hash-chained ledger.
 
+<p align="center">
+  <img src="assets/citation-traps.gif" alt="popper indexing 10 arXiv papers, rejecting 50 doctored citations and passing verify" width="900">
+  <br><sub>Indexing a real corpus, rejecting doctored citations, verifying the ledger.</sub>
+</p>
+
 ## Use as an MCP server
 
 popper runs on macOS and Linux with Python 3.12. The model is SubQ Savant through [OpenCode](https://opencode.ai), which serves `opencode/subq-savant-1.4-free` without an API key.

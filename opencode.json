@@ -4,7 +4,7 @@
   "mcp": {
     "popper-mcp": {
       "type": "local",
-      "command": [".venv/bin/popper", "mcp", "--stdio", "--corpus", "corpora/dd-real", "--run", "runs/opencode"],
+      "command": [".venv/bin/popper", "mcp", "--stdio"],
       "enabled": true,
       "environment": {}
     }
